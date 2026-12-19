@@ -59,10 +59,10 @@
         default_layer {
             display-name = "Dvorak";
             bindings = <
-                &kp SQT        &kp COMMA  &lt 4 DOT            &kp P             &kp Y      &kp F             &kp G     &kp C                &kp R      &kp L
-                &kp A          &kp O      &mt LEFT_CONTROL E   &kp U             &kp I      &kp D             &kp H     &mt RIGHT_CONTROL T  &kp N      &kp S
-                &kp SEMICOLON  &kp Q      &kp J                &kp K             &kp X      &kp B             &kp M     &kp W                &kp V      &kp Z
-                &mt LGUI ESC   &mo 3      &mt LALT BSPC        &mo 1             &mt LSHIFT SPACE  &mt RCTRL ENTER  &mo 2  &mt LALT TAB      &mo 3      &kp MINUS
+                &mt LGUI SQT   &kp COMMA  &lt 4 DOT            &kp P             &kp Y             &kp F            &kp G     &kp C                &kp R      &kp L
+                &kp A          &kp O      &mt LEFT_CONTROL E   &kp U             &kp I             &kp D            &kp H     &mt RIGHT_CONTROL T  &kp N      &kp S
+                &kp SEMICOLON  &kp Q      &kp J                &kp K             &kp X             &kp B            &kp M     &kp W                &kp V      &kp Z
+                &mt LGUI ESC   &mo 3      &mt LALT BSPC        &mo 1             &mt LSHIFT SPACE  &mt RCTRL ENTER  &mo 2     &mt LALT TAB         &mo 3      &kp MINUS
             >;
         };
 #else
