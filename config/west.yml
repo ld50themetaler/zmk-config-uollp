@@ -2,10 +2,16 @@ manifest:
   remotes:
     - name: skubmdi
       url-base: https://github.com/skubmdi
+    - name: prospector
+      url-base: https://github.com/t-ogura
   projects:
     - name: zmk-keyboard-uollp
       remote: skubmdi
       revision: v0.3
       import: west.yml
+    - name: prospector-zmk-module
+      remote: prospector
+      revision: v2.2b
+      path: modules/prospector-zmk-module
   self:
     path: config
