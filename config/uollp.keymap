@@ -59,10 +59,10 @@
         default_layer {
             display-name = "Dvorak";
             bindings = <
-                &mt LGUI SQT   &kp COMMA  &lt 4 DOT            &kp P             &kp Y             &kp F            &kp G     &kp C                &kp R      &kp L
-                &kp A          &kp O      &mt LEFT_CONTROL E   &kp U             &kp I             &kp D            &kp H     &mt RIGHT_CONTROL T  &kp N      &kp S
-                &kp SEMICOLON  &kp Q      &kp J                &kp K             &kp X             &kp B            &kp M     &kp W                &kp V      &kp Z
-                &mt LGUI ESC   &mo 3      &mt LALT BSPC        &mo 1             &mt LSHIFT SPACE  &mt RCTRL ENTER  &mo 2     &mt LALT TAB         &mo 3      &kp MINUS
+                &mt LGUI SQT          &kp COMMA  &lt 4 DOT            &kp P             &kp Y             &kp F            &kp G     &kp C                &kp R      &kp L
+                &kp A                 &kp O      &mt LEFT_CONTROL E   &kp U             &kp I             &kp D            &kp H     &mt RIGHT_CONTROL T  &kp N      &kp S
+                &mt LSHIFT SEMICOLON  &kp Q      &kp J                &kp K             &kp X             &kp B            &kp M     &kp W                &kp V      &kp Z
+                &mo 3                 &kp LCTRL  &mt LALT BSPC        &mo 1             &mt LSHIFT SPACE  &mt RCTRL ENTER  &mo 2     &mt LALT TAB         &kp RCTRL  &mo 3
             >;
         };
 #else
@@ -84,10 +84,10 @@
         lower_layer {
             display-name = "Lower";
             bindings = <
-                &kp F1         &kp F2     &kp F3               &kp F4            &kp F5     &kp HOME          &kp PAGE_DOWN  &kp PAGE_UP     &kp END    &kp SLASH
-                &kp F6         &kp F7     &mt LEFT_CONTROL F8  &kp F9            &kp F10    &alt_grav_macro   &kp LEFT       &kp DOWN        &kp UP     &kp RIGHT
-                &kp F11        &kp F12    &kp PSCRN            &kp SLCK          &kp INS    &kp LPAR          &kp RPAR       &kp LBRC        &kp RBRC   &none
-                &trans         &trans     &mt LALT DEL         &trans            &trans     &trans            &trans         &trans          &trans     &trans
+                &kp F1          &kp F2     &kp F3               &kp F4            &kp F5     &trans            &kp HOME       &kp PAGE_DOWN   &kp PAGE_UP     &kp END
+                &kp F6          &kp F7     &mt LEFT_CONTROL F8  &kp F9            &kp F10    &alt_grav_macro   &kp LEFT       &kp DOWN        &kp UP          &kp RIGHT
+                &mt LSHIFT F11  &kp F12    &kp PSCRN            &kp SLCK          &kp INS    &trans            &trans         &trans          &trans          &trans
+                &trans          &trans     &mt LALT DEL         &trans            &trans     &trans            &trans         &trans          &trans          &trans
             >;
         };
 
@@ -95,10 +95,10 @@
         raise_layer {
             display-name = "Raise";
             bindings = <
-                &kp N1         &kp N2     &kp N3               &kp N4            &kp N5     &kp N6            &kp N7         &kp N8          &kp N9     &kp N0
-                &none          &none      &kp ESC              &none             &kp TAB    &kp LBKT          &kp RBKT       &kp SLASH       &kp EQUAL  &kp MINUS
-                &none          &none      &none                &none             &none      &kp GRAVE         &kp BSLH       &none           &none      &none
-                &trans         &trans     &trans               &trans            &trans     &trans            &trans         &trans          &trans     &trans
+                &kp N1         &kp N2               &kp N3               &kp N4            &kp N5     &kp N6            &kp N7         &kp N8          &kp N9     &kp N0
+                &none          &alt_grav_macro      &kp ESC              &kp ENTER         &kp TAB    &kp LBKT          &kp RBKT       &kp SLASH       &kp EQUAL  &kp MINUS
+                &none          &none                &none                &none             &none      &kp GRAVE         &kp BSLH       &none           &none      &none
+                &trans         &trans               &trans               &trans            &trans     &trans            &trans         &trans          &trans     &trans
             >;
         };
 
@@ -117,10 +117,10 @@
         mouse_layer {
             display-name = "Mouse";
             bindings = <
-                &trans         &mkp MB2   &trans               &mkp MB1          &trans     &trans            &msc SCRL_DOWN &msc SCRL_UP    &trans          &trans
-                &trans         &mkp MB2   &trans               &mkp MB1          &mkp MCLK  &mmv MOVE_LEFT    &mmv MOVE_DOWN &mmv MOVE_UP    &mmv MOVE_RIGHT &trans
-                &trans         &trans     &trans               &trans            &trans     &mkp LCLK         &mkp MCLK      &mkp RCLK       &trans          &trans
-                &trans         &trans     &trans               &trans            &mkp LCLK  &mkp RCLK         &trans         &trans          &trans          &trans
+                &trans         &mkp MB2   &trans   &mkp MB1    &trans          &trans       &trans            &msc SCRL_DOWN    &msc SCRL_UP    &trans
+                &trans         &mkp MB2   &trans   &mkp MB1    &mkp MCLK       &trans       &mmv MOVE_LEFT    &mmv MOVE_DOWN    &mmv MOVE_UP    &mmv MOVE_RIGHT
+                &trans         &trans     &trans   &trans      &trans          &mkp LCLK    &mkp MCLK         &mkp RCLK         &trans          &trans
+                &trans         &trans     &trans   &trans      &mkp LCLK       &mkp RCLK    &trans            &trans            &trans          &trans
             >;
         };
     };
