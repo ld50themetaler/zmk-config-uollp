@@ -1,0 +1,7 @@
+.west/
+build/
+firmware/
+modules/
+zephyr/
+zmk/
+zmk-keyboard-uollp/
